@@ -1,4 +1,4 @@
-# 📁 SATA File & Folder Manager
+# 📁CTRL Z File & Folder Manager
 
 تطبيق سطح مكتب لإدارة الملفات والمجلدات مبني بلغة **C# (Windows Forms)**، يهدف إلى تطبيق المفاهيم الأساسية لأنظمة التشغيل (**Operating Systems**) في بيئة عملية بواجهة مستخدم حديثة وتفاعلية.
 
