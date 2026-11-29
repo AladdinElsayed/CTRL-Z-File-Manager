@@ -44,5 +44,5 @@
    ```bash
      https://github.com/AladdinElsayed/CTRL-Z-File-Manager.git
    ```
-3. افتح ملف المشروع الرئيسي **`SATA_FileManager.sln`** عبر Visual Studio.
+3. افتح ملف المشروع الرئيسي **`File Manager.sln`** عبر Visual Studio.
 4. اضغط على **`F5`** (أو زر **Start**) لبناء وتشغيل البرنامج.
