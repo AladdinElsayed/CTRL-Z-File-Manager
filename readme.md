@@ -42,7 +42,7 @@
 1. تأكد من تثبيت **Visual Studio** مع حزمة **.NET Desktop Development**.
 2. قم بعمل **Clone** للمستودع أو تحميل الملفات:
    ```bash
-   git clone https://github.com/AladdinElsayed/CTRL-Z-File-Manager.git
+     https://github.com/AladdinElsayed/CTRL-Z-File-Manager.git
    ```
 3. افتح ملف المشروع الرئيسي **`SATA_FileManager.sln`** عبر Visual Studio.
 4. اضغط على **`F5`** (أو زر **Start**) لبناء وتشغيل البرنامج.
